@@ -1,0 +1,6 @@
+Key=Value
+BUCKET_NAME=doc-pilot-ai
+DATA_SOURCE_ID=2OECT7ML1I
+KNOWLEDGE_BASE_ID=EIOKJWQQFK
+MODEL_ID=us.anthropic.claude-haiku-4-5-20251001-v1:0
+TABLE_NAME=doc-pilot
