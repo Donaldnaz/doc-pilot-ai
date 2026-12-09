@@ -1,5 +1,0 @@
-{
-  "httpMethod": "POST",
-  "path": "/chat",
-  "body": "{\"conversationId\":\"CONV#test-conversation\",\"message\":\"What are the key points in the documents?\",\"documentIds\":[\"DOC#test-document\"]}"
-}
